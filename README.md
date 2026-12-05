@@ -1,45 +1,73 @@
-<!-- <img width="30px" margin="0px" src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif"> -->
-<h1>Hello, I am <a href="https://weathergit.github.io/">Tian Qi</a></h1>
-</h1>
+# Qi Tian (田琪)
 
-### 📬 Find me at
-[![Github Badge](http://img.shields.io/badge/-Github-black?style=flat-square&logo=github&link=https://github.com/weathergit/)](https://github.com/weathergit/) 
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:qtianaddress@gmail.com)](mailto:qtianaddress@gmail.com)
-[![Orcid Badge](https://img.shields.io/badge/-Orcid-green?style=flat-square&logo=Orcid&logoColor=white&link=https://orcid.org/0000-0001-8897-1714)](https://orcid.org/0000-0001-8897-1714)
+**Postdoctoral Researcher** · China Agricultural University, College of Biological Sciences
 
-### About me
-I'm a **PhD 🎓 @ NorthWest A&F University [Chinese](https://www.nwsuaf.edu.cn/)/[English](https://en.nwsuaf.edu.cn/)** majoring in GIS/Agriculture. <br/><br/>
+Based in Shenzhen, China · [GitHub](https://github.com/weathergit/) · [Email](mailto:qtianaddress@gmail.com) · [ORCID](https://orcid.org/0000-0001-8897-1714) · [Academic page](https://weathergit.github.io/)
 
-and **Now** working as a postDoc in [China Agriculture University](https://www.cau.edu.cn/).
+---
 
+## About / 关于我
 
-## ⚡️ A Few Quick Facts
+田琪，2025 年博士毕业于西北农林科技大学，现为中国农业大学博士后研究员，现居深圳。研究围绕农业生态系统、遥感数据分析与人工智能三个方向展开，关注作物模型、表型组学与深度学习的交叉应用；日常借助 Codex、Claude、WorkBuddy、DeepSeek Harness 等 AI 编程工具开展科研与开发工作。
 
-- 🔭 I’m currently PhD candidate at **@ NorthWest A&F University - College of Natural resources & Enviroment [Chinese](https://zhxy.nwafu.edu.cn/)|[English](https://zhxy.nwafu.edu.cn/english/)**
-- <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  I enjoy working on
-  - 📊 <span style="color:red">Machine Learning & Data Science</span>
-  - 🖼 <span style="color:red">Computer Vision and Image Processing</span>
-  - 🛠 <span style="color:red">Agriculture modeling & GIS</span>
-  - 🤖 <span style="color:red">Plant Phenotyping and Remote Sensing</span>
-- 📝 I write technical blogs and articles
-- 👯 I’m looking to collaborate on developing the crop simulation models & machine leaning algorithms
-- 💬 Ask me about Python, ML, DL, CV, Crop science
-- 📙 Check out my [Resume](https://github.com/weathergit/weathergit/blob/main/TianQi_CV_EN.pdf)
-- 🎉 Fun-Fact: I ❤️ coding and writing🚀 and football⚾
+Qi Tian received his PhD from Northwest A&F University in 2025 and is currently a postdoctoral researcher at China Agricultural University, based in Shenzhen. His research spans agroecosystems, remote sensing data analysis, and artificial intelligence, with a focus on crop modeling, phenomics, and deep learning. He uses AI coding tools such as Codex, Claude, WorkBuddy, and DeepSeek Harness in his daily research and development.
 
-  
-### 🖥️ My DevSetup
-<img src="https://img.shields.io/badge/Chrome-555555.svg?&style=flat-square&logo=google-chrome&logoColor=FABC0C"> <img src="https://img.shields.io/badge/VS Code-555555?style=flat-square&logo=visual-studio-code&logoColor=007ACC"> <img src="https://img.shields.io/badge/Terminal-555555.svg?&style=flat-square&logo=powershell&logoColor=white"> <img src="https://img.shields.io/badge/Jupyter-555555.svg?&style=flat-square&logo=jupyter&logoColor=F37626"> <img src="https://img.shields.io/badge/Ubuntu-555555.svg?&style=flat-square&logo=Ubuntu&logoColor=1ED760">
+---
 
-### ⚙️ Some Tool and Tech I use
-<code><img height="30" src="https://avatars0.githubusercontent.com/u/1525981?s=200&v=4"></code>
-<code><img height="30" src="https://avatars.githubusercontent.com/u/21003710?s=48&v=4"></code>
-<code><img height="30" src="https://avatars.githubusercontent.com/u/513560?s=48&v=4"></code>
-<code><img height="30" src="https://avatars.githubusercontent.com/u/7388996?s=48&v=4"></code>
-<code><img height="30" src="https://avatars.githubusercontent.com/u/53057619?s=48&v=4"></code>
+## Research Interests / 研究方向
 
+- **Agroecosystem & crop modeling** — APSIM, DSSAT, phenology simulation
+- **Remote sensing & GIS** — Google Earth Engine, UAV, land-use change
+- **Computer vision & phenomics** — phenotyping, object detection, YOLO
+- **Machine learning** — deep learning, PyTorch, LLM, data fusion
 
-### 🚀 Quick Stats
-<p align="center">
-<img width="450" align="left" src="https://github-readme-stats.vercel.app/api?username=weathergit" alt="Tian Qin's Github Stats" />
-</p>
+---
+
+## Education & Experience / 教育与经历
+
+- **2025 – Present** — Postdoctoral Researcher, China Agricultural University, College of Biological Sciences
+- **2019 – 2025** — PhD, Northwest A&F University, College of Natural Resources & Environment (Profs. Yu Qiang and Zhao Gang)
+- **2019 – 2022** — M.Sc. (recommended), Northwest A&F University (Prof. Yue Chao); developed a forest fire spread algorithm
+- **2015 – 2019** — B.Eng., Northwest A&F University, College of Natural Resources & Environment (Prof. Zhu Qiuan)
+
+---
+
+## Selected Publications / 代表论文
+
+1. **Tian, Q.**, Qu, J., Yin, L., et al. (2026). SporaScan: cost-effective, high-precision leaf-disc disease severity assessment for grapevine downy mildew. *Pest Management Science*. (Co-first author) [DOI](https://doi.org/10.1002/ps.71193)
+2. **Tian, Q.**, Zhao, G., Yan, C., et al. (2024). Enhancing practicality of deep learning for crop disease identification under field conditions: insights from model evaluation and crop-specific approaches. *Pest Management Science*. (First author) [DOI](https://doi.org/10.1002/ps.8317)
+3. Wang, X., He, L., Li, P., et al., **Tian, Q.**, et al. (2026). Spatially adaptive estimation of multi-layer soil temperature at a daily time-step across China during 2010–2020. *Earth System Science Data*. [DOI](https://doi.org/10.5194/essd-18-97-2026)
+4. Yan, C., Liang, Z., Cheng, H., et al., **Tian, Q.**, et al. (2025). CDIP-ChatGLM3: A dual-model approach integrating computer vision and language modeling for crop disease identification and prescription. *Computers and Electronics in Agriculture*. [DOI](https://doi.org/10.1016/j.compag.2025.110442)
+5. Chen, B., Zhao, G., **Tian, Q.**, et al. (2025). Climate-driven shifts in suitable areas of *Alternaria leaf blotch* on apples: projections and uncertainty analysis in China. *Agricultural and Forest Meteorology*. [DOI](https://doi.org/10.1016/j.agrformet.2025.110464)
+6. Tan, J., Zhao, G., **Tian, Q.**, et al. (2024). Overcoming mechanistic limitations of process-based phenological models: a data clustering method for large-scale applications. *Agricultural and Forest Meteorology*. [DOI](https://doi.org/10.1016/j.agrformet.2024.110167)
+7. Yan, C., Liang, Z., Yin, L., et al., **Tian, Q.**, et al. (2024). AFM-YOLOv8s: an accurate, fast, and highly robust model for detection of sporangia of *Plasmopara viticola* with various morphological variants. *Plant Phenomics*. [DOI](https://doi.org/10.34133/plantphenomics.0246)
+
+Full publication list: [Academic page](https://weathergit.github.io/) · [ORCID](https://orcid.org/0000-0001-8897-1714)
+
+---
+
+## Open Source / 开源项目
+
+- [LeafDiscDiagnosis](https://github.com/weathergit/LeafDiscDiagnosis) — SporaScan pipeline for leaf-disc disease severity assessment; Python, YOLOv8n, Mobile SAM, U-Net. [Paper](https://doi.org/10.1002/ps.71193)
+- [agri-task-skills](https://github.com/weathergit/agri-task-skills) — conversational skills for recording six types of farming tasks; JavaScript. [Demo](https://weathergit.github.io/agri-task-skills/)
+- [qunyinghui](https://github.com/weathergit/qunyinghui) — role-playing group chat and debate Android app; JavaScript.
+- [Lab_Mixed_Field](https://github.com/weathergit/Lab_Mixed_Field) — research dataset.
+
+---
+
+## Skills / 技能
+
+- **AI 编程工具 / AI coding tools** — Codex, Claude, WorkBuddy, DeepSeek Harness
+- **熟悉领域 / Domains** — 农业生态系统、遥感数据分析、人工智能 / Agroecosystems, remote sensing data analysis, artificial intelligence
+
+---
+
+## Beyond Research / 兴趣
+
+Tennis, football, photography and travel. Occasional technical writing.
+
+---
+
+## Contact / 联系
+
+[Email](mailto:qtianaddress@gmail.com) · [GitHub](https://github.com/weathergit/) · [ORCID](https://orcid.org/0000-0001-8897-1714) · [Academic page](https://weathergit.github.io/)
