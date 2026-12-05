@@ -50,7 +50,7 @@ Full publication list: [Academic page](https://weathergit.github.io/) · [ORCID]
 
 - [LeafDiscDiagnosis](https://github.com/weathergit/LeafDiscDiagnosis) — SporaScan pipeline for leaf-disc disease severity assessment; Python, YOLOv8n, Mobile SAM, U-Net. [Paper](https://doi.org/10.1002/ps.71193)
 - [agri-task-skills](https://github.com/weathergit/agri-task-skills) — conversational skills for recording six types of farming tasks; JavaScript. [Demo](https://weathergit.github.io/agri-task-skills/)
-- [qunyinghui](https://github.com/weathergit/qunyinghui) — role-playing group chat and debate Android app; JavaScript.
+- [qunyinghui](https://github.com/weathergit/qunyinghui) — role-playing group chat and debate Android app; JavaScript. [Demo](https://weathergit.github.io/qunyinghui/)
 - [Lab_Mixed_Field](https://github.com/weathergit/Lab_Mixed_Field) — research dataset.
 
 ---
